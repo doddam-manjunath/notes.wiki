@@ -1,4 +1,5 @@
-#!/bin/bash
+
+<pre><code>#!/bin/bash
 #cp -ar  /opt/altair/pbsworks/2020.3/access/exec/pas/python /altair/pbs_access_modern_comm/momclientmodules/python2
 
 export SHARED=/share/apps/mcm
@@ -19,3 +20,4 @@ chmod 755 $SHARED
 
 echo vi $PA_HOME/config/pas/conf/server.conf
 echo service pbsworks-pa restart
+</code></pre>
